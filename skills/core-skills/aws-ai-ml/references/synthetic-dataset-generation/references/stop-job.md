@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD033 -->
+
 When the user asks to cancel or stop a running synthetic dataset generation job (e.g., "stop the job", "cancel", "abort", "kill it", "the spec is wrong, stop it", "this is taking too long — stop"), follow this logic:
 
 1. **Identify the job to stop.**
@@ -6,7 +8,7 @@ When the user asks to cancel or stop a running synthetic dataset generation job 
    - If neither is available, ask the user to paste the ARN.
 
 2. **Confirm briefly.** Say something like:
-   > "This stops the job. A stopped job cannot be resumed. The cell will block for 1–5 min while the container shuts down gracefully. Continue?"
+   > "This stops the job. It cannot be undone: a stopped job cannot be resumed, and generating again means submitting a new job. The cell will block for 1–5 min while the container shuts down gracefully. Continue?"
 
    Skip this confirmation if the user was already explicit ("stop it now").
 
@@ -21,5 +23,3 @@ When the user asks to cancel or stop a running synthetic dataset generation job 
    - **`ResourceNotFound`** (SDK raises "Job '<name>' not found"): the ARN doesn't correspond to any job in this account and region. Report: "No job with that ARN was found — please double-check the ARN." Ask the user to re-supply it from their original submission output.
 
 5. **To confirm the transition landed later**, follow `progress-check.md` — poll via `DataPreparer.attach(job_arn, wait=False)`, read `job.job_status`. Terminal `Stopped` means the stop landed.
-
-<!-- markdownlint-disable-file MD033 -->

@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD033 MD056 -->
+
 # Dataset Quality Report Template
 
 Step 13 writes one Markdown report per completed quality evaluation job, at
@@ -164,5 +166,3 @@ _Not run — taxonomy was not selected (us-east-1 only; not in the default set).
 
 _Flags are descriptive: they say what is notable in the data, not what to do about it. Exploratory (free-form) findings, if run, were presented in the conversation and are not part of this report._
 ```
-
-<!-- markdownlint-disable-file MD033 MD056 -->

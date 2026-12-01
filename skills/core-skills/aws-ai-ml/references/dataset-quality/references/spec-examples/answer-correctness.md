@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD001 -->
+
 # Spec Examples: Answer Correctness (examples 1 to 8)
 
 Examples 1 to 8 of the dataset quality spec examples: the family that asks "is this answer right?". The routing tables, the use-case index and the spec-format notes are `spec-examples.md`; the Keep/Drop family is `spec-examples/keep-drop.md` and the measurement and inventory family is `spec-examples/measurements-and-inventory.md`. The structured `## Criteria` grammar is `structured-spec.md`. Every example here is written as open-ended prose.
@@ -197,5 +199,3 @@ Each record should meet the following quality bar:
 **This is the most common starting point for BYOD dataset evaluation.** When a user wants to evaluate a fine-tuning dataset against their quality bar, this pattern — structural checks plus a semantic relevance check — covers the vast majority of use cases.
 
 ---
-
-<!-- markdownlint-disable-file MD001 -->

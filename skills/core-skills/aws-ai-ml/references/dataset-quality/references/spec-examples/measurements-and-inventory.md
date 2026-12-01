@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD001 -->
+
 # Spec Examples: Measurements and Inventory (examples 17 to 20)
 
 Examples 17 to 20 of the dataset quality spec examples: the family that asks for values rather than verdicts (measurements next to checks, a benchmark characterization, an inventory with no per-row model calls, the documents as the authority). The routing tables, the use-case index and the spec-format notes are `spec-examples.md`; the other two families are `spec-examples/answer-correctness.md` and `spec-examples/keep-drop.md`. Examples 18 to 20 use the structured `## Criteria` format, whose grammar is `structured-spec.md`.
@@ -114,5 +116,3 @@ Output: `aggregate_criteria.<id>.value` holds each dictionary; `aggregate_criter
 ```
 
 Output: `rating_symbols_are_sp` and `tone_fits_brand` carry a verdict per row; `register` carries one of the three labels and `cited_sections` a number, both with `verdict: null`. Each documents criterion's entry in `context_criteria` says where its judge text came from in `judge_text_source`: `written` for the three above, because a model wrote it from the description; the other values are listed in `output-schema.md` "Aggregate report: `spec_eval` section". `tone_fits_brand` has no documents, so it has no `context_criteria` entry; the judge reads its prompt word for word.
-
-<!-- markdownlint-disable-file MD001 -->
